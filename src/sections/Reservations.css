@@ -1,0 +1,67 @@
+.reservas-section {
+  padding: 5rem 0;
+  background: #F5EDE1;
+}
+.reservas-container {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+.reservas-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+.form-input {
+  padding: 1.25rem;
+  border: 2px solid #ddd;
+  border-radius: 16px;
+  font-size: 1.1rem;
+  transition: border 0.3s;
+}
+.form-input:focus {
+  border-color: #C26B4A;
+  outline: none;
+}
+.form-button {
+  background: #5C4033;
+  color: white;
+  padding: 1.25rem;
+  border: none;
+  border-radius: 16px;
+  font-size: 1.25rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+.form-button:hover {
+  background: #C26B4A;
+}
+.success-message {
+  text-align: center;
+  font-size: 1.5rem;
+  color: #166534;
+  margin-top: 2rem;
+}
+.error-message {
+  text-align: center;
+  font-size: 1.5rem;
+  color: #991B1B;
+  margin-top: 2rem;
+}
+.success-msg {
+    max-width: 500px;
+    margin: 0 auto 1.5rem;
+    padding: 0.8rem;
+    background: #F5EDE1;
+    border: 1px solid #111;
+    color: #5C4033;
+    text-align: center;
+    margin-bottom: 30px;
+}
+.error {
+    display: block;
+    margin-top: 0.3rem;
+    color: #dc3545;
+    font-size: 0.9rem;
+}
